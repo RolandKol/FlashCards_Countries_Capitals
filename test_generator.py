@@ -11,19 +11,22 @@ def test_with_sample_countries():
             "name": "United States",
             "capital": "Washington, D.C.",
             "continent": "NA",
-            "continent_name": "North America"
+            "continent_name": "North America",
+            "currency": "$ - USD - United States Dollar"
         },
         "FR": {
             "name": "France",
             "capital": "Paris",
             "continent": "EU",
-            "continent_name": "Europe"
+            "continent_name": "Europe",
+            "currency": "€ - EUR - Euro"
         },
         "JP": {
             "name": "Japan",
             "capital": "Tokyo",
             "continent": "AS",
-            "continent_name": "Asia"
+            "continent_name": "Asia",
+            "currency": "¥ - JPY - Japanese Yen"
         }
     }
     
@@ -49,7 +52,8 @@ def test_with_sample_countries():
                 'name': country_info['name'],
                 'capital': country_info['capital'],
                 'continent': country_info['continent'],
-                'continent_name': country_info['continent_name']
+                'continent_name': country_info['continent_name'],
+                'currency': country_info.get('currency', 'Currency info not available')
             })
         return countries_data
     
